@@ -1,0 +1,92 @@
+# ETC perimeter-control project ignore rules.
+# Keep source, small required weights, and lightweight documentation in Git.
+# Keep local runtime output, manuscript build products, and private review
+# material out of public code releases.
+
+# MATLAB local state
+.matlab_prefdir/
+.matlab_prefdir_fresh/
+*.asv
+workspace.mat
+
+# Experiment output and logs
+output/
+log_*.csv
+log_*_meta.json
+*_progress.log
+*_DONE.flag
+*_FAIL.flag
+metrics_summary.csv
+
+# Temporary probe / smoke files
+__*probe*.csv
+__ps_write_probe_*.csv
+__matlab_write_probe.csv
+__tmp_*.txt
+__tmp_*.csv
+W_best_smoke*.mat
+*.__bak_for_*.mat
+*.__bak_*__.mat
+
+# Python / tool caches
+__pycache__/
+*.py[cod]
+
+# LaTeX build products
+*.aux
+*.bbl
+*.blg
+*.bcf
+*.fdb_latexmk
+*.fls
+*.idx
+*.ilg
+*.ind
+*.lof
+*.log
+*.lot
+*.nav
+*.out
+*.run.xml
+*.snm
+*.spl
+*.synctex
+*.synctex.gz
+*.toc
+*.vrb
+*.xdv
+*.tex.bak
+
+# Manuscript/review private or generated material
+ReviewerComments/
+ReviewerComments.zip
+ReviewerComments_template/
+Manuscript/build_xelatex/
+Manuscript/tmp/
+Manuscript/Initial _Submission/
+Manuscript/Pic/_backup_before_python_*/
+Manuscript/Pic/*.pdf
+Manuscript/Pic/*.svg
+Manuscript/Revision_R1.pdf
+Manuscript/Revision_R1.synctex*
+Manuscript/Reviewer2_Comment2_revision_plan.md
+Manuscript/optimize_ch5_fig*.py
+Manuscript/*.txt
+Manuscript/过程性修改/
+ch4_preview/
+*.pdf
+
+# Archives
+*.zip
+*.rar
+*.7z
+*.tar
+*.tar.gz
+*.tgz
+
+# OS / editor noise
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+*~

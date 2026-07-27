@@ -1,0 +1,25 @@
+# Binary assets: avoid noisy diffs and line-ending conversion.
+*.mat   binary
+*.png   binary
+*.jpg   binary
+*.jpeg  binary
+*.gif   binary
+*.tif   binary
+*.tiff  binary
+*.pdf   binary
+*.eps   binary
+*.fig   binary
+*.mexw64 binary
+*.mexa64 binary
+*.mexmaci64 binary
+*.mat.gz binary
+
+# Source and documentation.
+*.m    text eol=lf
+*.tex  text eol=lf
+*.bib  text eol=lf
+*.bst  text eol=lf
+*.cls  text eol=lf
+*.md   text eol=lf
+*.ps1  text eol=crlf
+*.bat  text eol=crlf
